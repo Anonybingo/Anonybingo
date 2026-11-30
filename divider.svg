@@ -1,0 +1,43 @@
+<svg viewBox="0 0 900 24" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f7ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00f7ff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <filter id="laserGlow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes sweepRight {
+      0% { transform: translateX(-260px); }
+      100% { transform: translateX(920px); }
+    }
+    @keyframes diamondPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+    .pulse-beam {
+      animation: sweepRight 3.2s ease-in-out infinite;
+    }
+    .center-node {
+      transform-origin: 450px 12px;
+      animation: diamondPulse 2s ease-in-out infinite;
+    }
+  </style>
+
+  
+  <line x1="20" y1="12" x2="880" y2="12" stroke="#00f7ff" stroke-opacity="0.18" stroke-width="1.5" />
+
+  
+  <rect class="pulse-beam" x="0" y="10.5" width="240" height="3" rx="1.5" fill="url(#beam)" filter="url(#laserGlow)" />
+
+  
+  <polygon class="center-node" points="450,5 457,12 450,19 443,12" fill="#00f7ff" filter="url(#laserGlow)" />
+</svg>
