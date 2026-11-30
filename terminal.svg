@@ -1,0 +1,85 @@
+<svg viewBox="0 0 900 320" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="100%" stop-color="#0d1323" />
+    </linearGradient>
+    <filter id="termGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes lineReveal {
+      0% { opacity: 0; transform: translateX(-8px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .line {
+      opacity: 0;
+      animation: lineReveal 0.45s ease-out forwards;
+      font-family: 'Fira Code', 'Cascadia Code', 'Courier New', monospace;
+      font-size: 14px;
+    }
+    .l1 { animation-delay: 0.2s; }
+    .l2 { animation-delay: 0.8s; }
+    .l3 { animation-delay: 1.5s; }
+    .l4 { animation-delay: 2.1s; }
+    .l5 { animation-delay: 2.7s; }
+    .l6 { animation-delay: 3.3s; }
+    .l7 { animation-delay: 3.9s; }
+    .l8 { animation-delay: 4.6s; }
+    .l9 { animation-delay: 5.2s; }
+    .l10 { animation-delay: 5.8s; }
+
+    .prompt { fill: #00f7ff; font-weight: 700; }
+    .cmd { fill: #f8fafc; font-weight: 600; }
+    .out { fill: #94a3b8; }
+    .key { fill: #38bdf8; font-weight: 600; }
+    .ok { fill: #00ff88; font-weight: 600; }
+    .titlebar {
+      font-family: 'Fira Code', 'Courier New', monospace;
+      font-size: 12px;
+      fill: #64748b;
+    }
+    .cursor {
+      fill: #00f7ff;
+      animation: cursorBlink 1s infinite;
+    }
+  </style>
+
+  
+  <rect width="900" height="320" rx="14" fill="url(#termBg)" stroke="#00f7ff" stroke-opacity="0.3" stroke-width="1.2" />
+
+  
+  <path d="M 14 0 L 886 0 Q 900 0 900 14 L 900 36 L 0 36 L 0 14 Q 0 0 14 0 Z" fill="#0f172a" />
+  <line x1="0" y1="36" x2="900" y2="36" stroke="#00f7ff" stroke-opacity="0.18" stroke-width="1" />
+
+  
+  <circle cx="24" cy="18" r="5.5" fill="#ff5f56" />
+  <circle cx="44" cy="18" r="5.5" fill="#ffbd2e" />
+  <circle cx="64" cy="18" r="5.5" fill="#27c93f" />
+  <text x="450" y="22" text-anchor="middle" class="titlebar">janson@anonybingo: ~/digital-lab — zsh</text>
+
+  
+  <text x="26" y="66" class="line l1"><tspan class="prompt">janson@kigali:~$</tspan> <tspan class="cmd">whoami --verbose</tspan></text>
+  <text x="26" y="90" class="line l2"><tspan class="out">→ </tspan><tspan class="cmd">Janson (@Anonybingo)</tspan><tspan class="out"> | Software Engineering @ ALU 🇷🇼 | Kigali, Rwanda</tspan></text>
+
+  <text x="26" y="122" class="line l3"><tspan class="prompt">janson@kigali:~$</tspan> <tspan class="cmd">cat ./production_stack.env</tspan></text>
+  <text x="26" y="146" class="line l4"><tspan class="key">PORTFOLIO</tspan><tspan class="out">="https://mejanson.vercel.app/" </tspan><tspan class="ok">[200 OK • LIVE]</tspan></text>
+  <text x="26" y="170" class="line l5"><tspan class="key">FINTECH</tspan><tspan class="out">="payrollsys (Next.js • TypeScript • Supabase • MTN MoMo &amp; Airtel API)"</tspan></text>
+  <text x="26" y="194" class="line l6"><tspan class="key">COMMERCE</tspan><tspan class="out">="MOUSSA_MARKET (Firebase Auth • Firestore • Real-Time Chat)"</tspan></text>
+  <text x="26" y="218" class="line l7"><tspan class="key">HARDWARE</tspan><tspan class="out">="IntruderAlarmSystemG7 (C++ • Arduino • PIR Motion Telemetry)"</tspan></text>
+
+  <text x="26" y="250" class="line l8"><tspan class="prompt">janson@kigali:~$</tspan> <tspan class="cmd">echo $CORE_DIRECTIVE</tspan></text>
+  <text x="26" y="274" class="line l9"><tspan class="ok">✔ "Architect clean full-stack systems. Encrypt sensitive data. Ship fast."</tspan></text>
+
+  <text x="26" y="302" class="line l10"><tspan class="prompt">janson@kigali:~$</tspan> <tspan class="cursor" filter="url(#termGlow)">█</tspan></text>
+</svg>
