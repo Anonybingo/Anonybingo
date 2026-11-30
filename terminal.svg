@@ -66,20 +66,20 @@
   <circle cx="24" cy="18" r="5.5" fill="#ff5f56" />
   <circle cx="44" cy="18" r="5.5" fill="#ffbd2e" />
   <circle cx="64" cy="18" r="5.5" fill="#27c93f" />
-  <text x="450" y="22" text-anchor="middle" class="titlebar">janson@anonybingo: ~/digital-lab — zsh</text>
+  <text x="450" y="22" text-anchor="middle" class="titlebar">janson@localhost: ~/digital-lab — zsh</text>
 
   
-  <text x="26" y="66" class="line l1"><tspan class="prompt">janson@kigali:~$</tspan> <tspan class="cmd">whoami --verbose</tspan></text>
-  <text x="26" y="90" class="line l2"><tspan class="out">→ </tspan><tspan class="cmd">Janson (@Anonybingo)</tspan><tspan class="out"> | Software Engineering @ ALU 🇷🇼 | Kigali, Rwanda</tspan></text>
+  <text x="26" y="66" class="line l1"><tspan class="prompt">janson@localhost:~$</tspan> <tspan class="cmd">whoami --verbose</tspan></text>
+  <text x="26" y="90" class="line l2"><tspan class="out">→ </tspan><tspan class="cmd">Janson (@Anonybingo)</tspan><tspan class="out"> | Full-Stack Software Engineer 🇷🇼 | Kigali, Rwanda</tspan></text>
 
-  <text x="26" y="122" class="line l3"><tspan class="prompt">janson@kigali:~$</tspan> <tspan class="cmd">cat ./production_stack.env</tspan></text>
+  <text x="26" y="122" class="line l3"><tspan class="prompt">janson@localhost:~$</tspan> <tspan class="cmd">cat ./production_stack.env</tspan></text>
   <text x="26" y="146" class="line l4"><tspan class="key">PORTFOLIO</tspan><tspan class="out">="https://mejanson.vercel.app/" </tspan><tspan class="ok">[200 OK • LIVE]</tspan></text>
   <text x="26" y="170" class="line l5"><tspan class="key">FINTECH</tspan><tspan class="out">="payrollsys (Next.js • TypeScript • Supabase • MTN MoMo &amp; Airtel API)"</tspan></text>
   <text x="26" y="194" class="line l6"><tspan class="key">COMMERCE</tspan><tspan class="out">="MOUSSA_MARKET (Firebase Auth • Firestore • Real-Time Chat)"</tspan></text>
   <text x="26" y="218" class="line l7"><tspan class="key">HARDWARE</tspan><tspan class="out">="IntruderAlarmSystemG7 (C++ • Arduino • PIR Motion Telemetry)"</tspan></text>
 
-  <text x="26" y="250" class="line l8"><tspan class="prompt">janson@kigali:~$</tspan> <tspan class="cmd">echo $CORE_DIRECTIVE</tspan></text>
+  <text x="26" y="250" class="line l8"><tspan class="prompt">janson@localhost:~$</tspan> <tspan class="cmd">echo $CORE_DIRECTIVE</tspan></text>
   <text x="26" y="274" class="line l9"><tspan class="ok">✔ "Architect clean full-stack systems. Encrypt sensitive data. Ship fast."</tspan></text>
 
-  <text x="26" y="302" class="line l10"><tspan class="prompt">janson@kigali:~$</tspan> <tspan class="cursor" filter="url(#termGlow)">█</tspan></text>
+  <text x="26" y="302" class="line l10"><tspan class="prompt">janson@localhost:~$</tspan> <tspan class="cursor" filter="url(#termGlow)">█</tspan></text>
 </svg>
