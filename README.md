@@ -203,7 +203,9 @@
   <br/><br/>
 
   <!-- LIVE WAKATIME VS CODE TELEMETRY -->
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=Anonybingo&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF&text_color=C9D1D9&layout=compact" alt="WakaTime Coding Stats" />
+  <a href="https://wakatime.com/@9aecd927-6e24-467f-b364-6ae72d2a91b1">
+    <img src="https://github-readme-stats.vercel.app/api/wakatime?username=9aecd927-6e24-467f-b364-6ae72d2a91b1&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF&text_color=C9D1D9&layout=compact" alt="WakaTime Coding Stats" />
+  </a>
   <br/><br/>
 
   <!-- STATS + TOP LANGUAGES -->
@@ -232,6 +234,9 @@
   </a>
   <a href="https://github.com/Anonybingo">
     <img src="https://img.shields.io/badge/💻_GITHUB-@ANONYBINGO-0D1117?style=for-the-badge&logo=github&logoColor=00F7FF" alt="GitHub" />
+  </a>
+  <a href="https://wakatime.com/@9aecd927-6e24-467f-b364-6ae72d2a91b1">
+    <img src="https://img.shields.io/badge/⏱️_WAKATIME-CODING_TELEMETRY-0D1117?style=for-the-badge&logo=wakatime&logoColor=00F7FF" alt="WakaTime" />
   </a>
   <a href="https://instagram.com/_janson__/">
     <img src="https://img.shields.io/badge/📸_INSTAGRAM-@__JANSON____-0D1117?style=for-the-badge&logo=instagram&logoColor=00F7FF" alt="Instagram" />
