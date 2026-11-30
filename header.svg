@@ -95,7 +95,7 @@
 
   
   <circle class="blink" cx="42" cy="36" r="5" fill="#00ff88" filter="url(#glow)" />
-  <text x="55" y="40" class="hud-text">SYSTEM ONLINE // KIGALI, RW</text>
+  <text x="55" y="40" class="hud-text">SYSTEM ONLINE // LOCALHOST</text>
   <text x="858" y="40" text-anchor="end" class="hud-text">HANDLE: @ANONYBINGO</text>
 
   
@@ -103,7 +103,7 @@
   <text x="450" y="148" text-anchor="middle" class="subtitle">FULL-STACK SOFTWARE ENGINEER // FINTECH &amp; CLOUD</text>
 
   
-  <text x="450" y="186" text-anchor="middle" class="hud-text">PORTFOLIO: MEJANSON.VERCEL.APP  •  ALU SOFTWARE ENGINEERING</text>
+  <text x="450" y="186" text-anchor="middle" class="hud-text">PORTFOLIO: MEJANSON.VERCEL.APP  •  FULL-STACK ENGINEERING</text>
 
   
   <rect class="scanner" x="12" y="4" width="876" height="2.5" fill="url(#neonLine)" filter="url(#glow)" />
